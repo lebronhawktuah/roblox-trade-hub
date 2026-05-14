@@ -1,0 +1,58 @@
+:root {
+    --bg-main: #0f172a;
+    --card-bg: rgba(30, 41, 59, 0.6);
+    --text-main: #f8fafc;
+    --text-muted: #94a3b8;
+    --accent: #3b82f6;
+    --success: #10b981;
+    --danger: #ef4444;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+
+body { background-color: var(--bg-main); color: var(--text-main); min-height: 100vh; }
+
+.navbar {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 1rem 3rem; background: rgba(15, 23, 42, 0.85);
+    backdrop-filter: blur(12px); border-bottom: 1px solid rgba(255,255,255,0.05);
+    position: sticky; top: 0; z-index: 100;
+}
+
+.logo { font-size: 1.5rem; font-weight: 800; display: flex; align-items: center; gap: 8px; }
+.live-dot { width: 10px; height: 10px; background-color: var(--success); border-radius: 50%; box-shadow: 0 0 10px var(--success); animation: pulse 2s infinite; }
+
+@keyframes pulse { 0% { opacity: 1; } 50% { opacity: 0.4; } 100% { opacity: 1; } }
+
+.nav-links { display: flex; gap: 2rem; align-items: center; }
+.nav-links a { color: var(--text-muted); text-decoration: none; font-weight: 600; transition: color 0.2s; }
+.nav-links a:hover, .nav-links a.active { color: var(--text-main); }
+
+.login-btn {
+    background: var(--accent); color: white; border: none;
+    padding: 0.6rem 1.2rem; border-radius: 8px; font-weight: bold;
+    cursor: pointer; transition: background 0.2s;
+}
+.login-btn:hover { background: #2563eb; }
+
+.dashboard { padding: 3rem; max-width: 1400px; margin: 0 auto; }
+.dash-header { margin-bottom: 3rem; text-align: center; }
+.dash-header h1 { font-size: 2.5rem; margin-bottom: 0.5rem; }
+.dash-header p { color: var(--text-muted); font-size: 1.1rem; }
+
+.item-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.5rem; }
+
+.item-card {
+    background: var(--card-bg); border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 12px; padding: 1.5rem; backdrop-filter: blur(8px);
+    transition: transform 0.2s, border-color 0.2s;
+}
+.item-card:hover { transform: translateY(-4px); border-color: var(--accent); }
+
+.item-name { font-size: 1.25rem; font-weight: 700; margin-bottom: 1rem; }
+.stat-row { display: flex; justify-content: space-between; margin-bottom: 0.5rem; font-size: 0.95rem; }
+.stat-label { color: var(--text-muted); }
+.stat-value { font-weight: bold; }
+.val-num { color: #f59e0b; }
+.rap-num { transition: color 0.3s; }
+.projected-tag { background: var(--danger); padding: 2px 6px; border-radius: 4px; font-size: 0.75rem; font-weight: bold; }

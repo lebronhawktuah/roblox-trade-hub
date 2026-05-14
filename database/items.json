@@ -1,0 +1,29 @@
+{
+  "123": {
+    "id": 123,
+    "name": "Dominus Infernus",
+    "rap": 1500000,
+    "value": 1800000,
+    "demand": "High",
+    "trend": "Rising",
+    "projected": false
+  },
+  "456": {
+    "id": 456,
+    "name": "Valkyrie Helm",
+    "rap": 120000,
+    "value": 135000,
+    "demand": "Amazing",
+    "trend": "Stable",
+    "projected": false
+  },
+  "789": {
+    "id": 789,
+    "name": "Super Super Happy Face",
+    "rap": 85000,
+    "value": 90000,
+    "demand": "High",
+    "trend": "Dropping",
+    "projected": true
+  }
+}
